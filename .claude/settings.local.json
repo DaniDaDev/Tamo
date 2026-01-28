@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "Bash(Copy-Item \"Tamo\\\\Packages\\\\manifest.json\" \"Tamo\\\\Packages\\\\manifest.json.backup\")",
+      "WebFetch(domain:claude.com)",
+      "Bash(dir:*)",
+      "Bash(git checkout:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
